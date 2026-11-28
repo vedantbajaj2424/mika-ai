@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Mika AI",
+    "slug": "mika-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.mikaai.companion",
+      "versionCode": 1
+    },
+    "plugins": [
+      "react-native-webview"
+    ],
+    "splash": {
+      "backgroundColor": "#100914"
+    }
+  }
+}
